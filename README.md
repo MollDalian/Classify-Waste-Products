@@ -1,5 +1,7 @@
 # Classify Waste Products with Transfer Learning (VGG16)
 
+![Python](https://img.shields.io/badge/Python-3.x-blue) ![TensorFlow](https://img.shields.io/badge/TensorFlow-Keras-orange) ![License](https://img.shields.io/badge/License-MIT-green)
+
 An image classifier that sorts waste into **Organic (O)** or **Recyclable (R)**, built with TensorFlow/Keras and a pre-trained VGG16 network. The scenario: EcoClean, a waste-management organisation in GreenCity, wants to automate manual sorting, which is slow and error-prone.
 
 This was the final project of an IBM/Coursera deep-learning course (graded 20/20).
@@ -48,3 +50,7 @@ Training runs on CPU in roughly 15-30 minutes.
 - `classify_waste.py`: the same code as a standalone script
 - `images/`: figures exported from the notebook
 - `requirements.txt`: dependencies
+
+## License
+
+MIT, see [LICENSE](LICENSE).
