@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Dataset (downloaded by the notebook)
+o-vs-r-split/
+o-vs-r-split-reduced-1200.zip
+run.log
